@@ -37,8 +37,8 @@ return [
 
     'guards' => [
         'web' => [
-            'driver' => 'session',
-            'provider' => 'users',
+            'driver' => 'session', //uses session-based authentication
+            'provider' => 'users', //users come from users table
         ],
     ],
 
